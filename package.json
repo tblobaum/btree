@@ -1,0 +1,32 @@
+{
+  "name": "med-daemon",
+  "version": "0.1.0",
+  "description": "MED DAEMON: a medical-information routing daemon for AI-assisted intake summaries and configurable clinical forwarding.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "medical",
+    "daemon",
+    "ai",
+    "triage",
+    "intake",
+    "mailer-daemon"
+  ],
+  "author": "Thomas J. Blobaum",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "nodemailer": "^6.9.16",
+    "openai": "^4.78.1",
+    "zod": "^3.24.1"
+  }
+}
